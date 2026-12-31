@@ -1,7 +1,6 @@
-import { ArrowRight, Play, Star } from "lucide-react"
+import { ArrowRight, Play } from "lucide-react"
 
 import { DotPattern } from "@/registry/blocks/dot-pattern"
-import { Badge } from "@/registry/ui/badge"
 import { Button } from "@/registry/ui/button"
 
 export function HeroSection() {
@@ -16,14 +15,6 @@ export function HeroSection() {
 
       <div className="relative container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl text-center">
-          <div className="mb-8 flex justify-center">
-            <Badge variant="outline" className="border-foreground px-4 py-2">
-              <Star className="mr-2 h-3 w-3 fill-current" />
-              New: Multi-Target Registry for TanStack, Laravel &amp; Next.js
-              <ArrowRight className="ml-2 h-3 w-3" />
-            </Badge>
-          </div>
-
           <h1 className="mb-6 text-4xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
             Build Better
             <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
