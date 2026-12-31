@@ -1,47 +1,45 @@
-import { createFileRoute, Link } from "@tanstack/react-router"
-import { ArrowRight } from "lucide-react"
+import { createFileRoute } from "@tanstack/react-router"
 
-import { HeroSection } from "@/registry/blocks/hero-section"
-import { FeatureGrid } from "@/registry/blocks/feature-grid"
-import { KpiCards } from "@/registry/blocks/kpi-cards"
-import { Button } from "@/registry/ui/button"
+import { AboutSection } from "@/components/landing-page/about-section"
+import { BlogSection } from "@/components/landing-page/blog-section"
+import { ContactSection } from "@/components/landing-page/contact-section"
+import { CTASection } from "@/components/landing-page/cta-section"
+import { FaqSection } from "@/components/landing-page/faq-section"
+import { FeaturesSection } from "@/components/landing-page/features-section"
+import { LandingFooter } from "@/components/landing-page/footer"
+import { HeroSection } from "@/components/landing-page/hero-section"
+import { LogoCarousel } from "@/components/landing-page/logo-carousel"
+import { LandingNavbar } from "@/components/landing-page/navbar"
+import { PricingSection } from "@/components/landing-page/pricing-section"
+import { StatsSection } from "@/components/landing-page/stats-section"
+import { TeamSection } from "@/components/landing-page/team-section"
+import { TestimonialsSection } from "@/components/landing-page/testimonials-section"
 
 export const Route = createFileRoute("/")({
-  component: HomePage,
+  component: LandingPage,
 })
 
-function HomePage() {
+function LandingPage() {
   return (
-    <div>
-      <HeroSection
-        renderLink={({ href, children }) => (
-          <Link to={href as "/blocks" | "/starters"}>{children}</Link>
-        )}
-      />
+    <div className="min-h-screen bg-background">
+      <LandingNavbar />
 
-      <section className="border-b py-16">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <h2 className="text-2xl font-semibold tracking-tight">
-                Live block preview
-              </h2>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Migrated pure React KPI cards with monospace tabular metrics.
-              </p>
-            </div>
-            <Button variant="outline" size="sm" asChild>
-              <Link to="/preview/$slug" params={{ slug: "kpi-cards" }}>
-                Open isolated preview
-                <ArrowRight className="size-3.5" />
-              </Link>
-            </Button>
-          </div>
-          <KpiCards />
-        </div>
-      </section>
+      <main>
+        <HeroSection />
+        <LogoCarousel />
+        <StatsSection />
+        <AboutSection />
+        <FeaturesSection />
+        <TeamSection />
+        <PricingSection />
+        <TestimonialsSection />
+        <BlogSection />
+        <FaqSection />
+        <CTASection />
+        <ContactSection />
+      </main>
 
-      <FeatureGrid />
+      <LandingFooter />
     </div>
   )
 }

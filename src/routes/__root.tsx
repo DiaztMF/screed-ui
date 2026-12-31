@@ -5,6 +5,7 @@ import {
   Outlet,
   Scripts,
   createRootRoute,
+  useRouterState,
 } from "@tanstack/react-router"
 import { Moon, Sun } from "lucide-react"
 
@@ -76,6 +77,17 @@ function RootDocument({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname })
+  const isLanding = pathname === "/"
+
+  if (isLanding) {
+    return (
+      <RootDocument>
+        <Outlet />
+      </RootDocument>
+    )
+  }
+
   return (
     <RootDocument>
       <div className="flex min-h-screen flex-col">
