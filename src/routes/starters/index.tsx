@@ -23,7 +23,7 @@ const guides = [
     config: `{
   "rsc": false,
   "registries": {
-    "@screed": "https://<your-domain>/r/{name}.json"
+    "@screed": "https://screed-ui.vercel.app/r/{name}.json"
   }
 }`,
     install: "pnpm dlx shadcn@latest add @screed/hero-section @screed/kpi-cards",
@@ -43,7 +43,7 @@ import { HeroSection } from "@/components/blocks/hero-section"
     config: `{
   "rsc": false,
   "registries": {
-    "@screed": "https://<your-domain>/r/{name}.json"
+    "@screed": "https://screed-ui.vercel.app/r/{name}.json"
   }
 }`,
     install: "pnpm dlx shadcn@latest add @screed/auth-card @screed/kpi-cards",
@@ -61,7 +61,7 @@ import { AuthCard } from "@/components/blocks/auth-card"
     config: `{
   "rsc": true,
   "registries": {
-    "@screed-next": "https://<your-domain>/r/next/{name}.json"
+    "@screed-next": "https://screed-ui.vercel.app/r/next/{name}.json"
   }
 }`,
     install: "pnpm dlx shadcn@latest add @screed-next/pricing-grid @screed-next/auth-card",

@@ -69,7 +69,7 @@ Add the registry to `components.json`:
 {
   "rsc": false,
   "registries": {
-    "@screed": "https://<your-domain>/r/{name}.json"
+    "@screed": "https://screed-ui.vercel.app/r/{name}.json"
   }
 }
 ```
@@ -85,7 +85,7 @@ pnpm dlx shadcn@latest add @screed/hero-section @screed/kpi-cards @screed/auth-c
 {
   "rsc": true,
   "registries": {
-    "@screed-next": "https://<your-domain>/r/next/{name}.json"
+    "@screed-next": "https://screed-ui.vercel.app/r/next/{name}.json"
   }
 }
 ```

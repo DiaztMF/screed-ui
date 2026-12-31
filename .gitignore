@@ -12,3 +12,6 @@ dist
 Thumbs.db
 public/r
 src/routeTree.gen.ts
+
+.vercel
+.env*
