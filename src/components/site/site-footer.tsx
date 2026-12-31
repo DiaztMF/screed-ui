@@ -87,9 +87,8 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-dashed pt-6 text-xs text-muted-foreground sm:flex-row">
+        <div className="mt-10 flex items-center justify-center border-t border-dashed pt-6 text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} Diazt Muhammad Firmansyah · MIT License</p>
-          <p className="font-mono">1 source → @screed &amp; @screed-next</p>
         </div>
       </div>
     </footer>
