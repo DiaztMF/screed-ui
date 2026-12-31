@@ -139,6 +139,123 @@
       "files": [
         { "path": "src/registry/blocks/auth-card.tsx", "type": "registry:component", "target": "components/blocks/auth-card.tsx" }
       ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Semantic responsive table primitives with compact dashboard row padding.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/table.tsx", "type": "registry:ui", "target": "components/ui/table.tsx" }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Multi-line text input primitive.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/textarea.tsx", "type": "registry:ui", "target": "components/ui/textarea.tsx" }
+      ]
+    },
+    {
+      "name": "stats-section",
+      "type": "registry:block",
+      "title": "Stats Section",
+      "description": "4-column metric strip with dot-pattern backdrop and tabular monospace figures.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "card", "dot-pattern"],
+      "files": [
+        { "path": "src/registry/blocks/stats-section.tsx", "type": "registry:component", "target": "components/blocks/stats-section.tsx" }
+      ]
+    },
+    {
+      "name": "testimonials-section",
+      "type": "registry:block",
+      "title": "Testimonials Section",
+      "description": "3-column testimonial grid with monogram avatars and hairline footers.",
+      "registryDependencies": ["utils", "card"],
+      "files": [
+        { "path": "src/registry/blocks/testimonials-section.tsx", "type": "registry:component", "target": "components/blocks/testimonials-section.tsx" }
+      ]
+    },
+    {
+      "name": "faq-section",
+      "type": "registry:block",
+      "title": "FAQ Section",
+      "description": "Accessible accordion FAQ block built with zero extra dependencies.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/blocks/faq-section.tsx", "type": "registry:component", "target": "components/blocks/faq-section.tsx" }
+      ]
+    },
+    {
+      "name": "cta-section",
+      "type": "registry:block",
+      "title": "CTA Section",
+      "description": "Clean call-to-action panel with optional renderLink slot.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "button"],
+      "files": [
+        { "path": "src/registry/blocks/cta-section.tsx", "type": "registry:component", "target": "components/blocks/cta-section.tsx" }
+      ]
+    },
+    {
+      "name": "contact-section",
+      "type": "registry:block",
+      "title": "Contact Section",
+      "description": "Framework-agnostic contact form block wired via onSubmitValues callback.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "button", "card", "input", "textarea"],
+      "files": [
+        { "path": "src/registry/blocks/contact-section.tsx", "type": "registry:component", "target": "components/blocks/contact-section.tsx" }
+      ]
+    },
+    {
+      "name": "site-footer",
+      "type": "registry:block",
+      "title": "Site Footer",
+      "description": "Multi-column marketing footer with newsletter callback and renderLink slot.",
+      "registryDependencies": ["utils", "button", "input", "separator"],
+      "files": [
+        { "path": "src/registry/blocks/site-footer.tsx", "type": "registry:component", "target": "components/blocks/site-footer.tsx" }
+      ]
+    },
+    {
+      "name": "dashboard-shell",
+      "type": "registry:block",
+      "title": "Dashboard Shell",
+      "description": "Collapsible sidebar + mobile drawer + topbar layout with renderLink slot.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "button"],
+      "files": [
+        { "path": "src/registry/blocks/dashboard-shell.tsx", "type": "registry:component", "target": "components/blocks/dashboard-shell.tsx" }
+      ]
+    },
+    {
+      "name": "area-chart-card",
+      "type": "registry:block",
+      "title": "Area Chart Card",
+      "description": "Interactive Recharts area chart with 90d/30d/7d range switcher and SSR-safe mount.",
+      "dependencies": ["recharts"],
+      "registryDependencies": ["utils", "card"],
+      "files": [
+        { "path": "src/registry/blocks/area-chart-card.tsx", "type": "registry:component", "target": "components/blocks/area-chart-card.tsx" }
+      ]
+    },
+    {
+      "name": "data-table",
+      "type": "registry:block",
+      "title": "Data Table",
+      "description": "Sortable, searchable, paginated table powered by @tanstack/react-table.",
+      "dependencies": ["@tanstack/react-table", "lucide-react"],
+      "registryDependencies": ["utils", "badge", "button", "card", "input", "table"],
+      "files": [
+        { "path": "src/registry/blocks/data-table.tsx", "type": "registry:component", "target": "components/blocks/data-table.tsx" }
+      ]
     }
   ]
 }

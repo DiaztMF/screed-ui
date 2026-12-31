@@ -2,12 +2,25 @@ import type { ReactNode } from "react"
 import { createFileRoute, Link } from "@tanstack/react-router"
 import { ArrowLeft } from "lucide-react"
 
+import { AreaChartCard } from "@/registry/blocks/area-chart-card"
 import { AuthCard } from "@/registry/blocks/auth-card"
+import { ContactSection } from "@/registry/blocks/contact-section"
+import { CtaSection } from "@/registry/blocks/cta-section"
+import { DashboardShell } from "@/registry/blocks/dashboard-shell"
+import {
+  DataTable,
+  defaultMemberColumns,
+  defaultMembers,
+} from "@/registry/blocks/data-table"
 import { DotPattern } from "@/registry/blocks/dot-pattern"
+import { FaqSection } from "@/registry/blocks/faq-section"
 import { FeatureGrid } from "@/registry/blocks/feature-grid"
 import { HeroSection } from "@/registry/blocks/hero-section"
 import { KpiCards } from "@/registry/blocks/kpi-cards"
 import { PricingGrid } from "@/registry/blocks/pricing-grid"
+import { SiteFooter } from "@/registry/blocks/site-footer"
+import { StatsSection } from "@/registry/blocks/stats-section"
+import { TestimonialsSection } from "@/registry/blocks/testimonials-section"
 import { Button } from "@/registry/ui/button"
 
 const PREVIEWS: Record<string, () => ReactNode> = {
@@ -36,6 +49,37 @@ const PREVIEWS: Record<string, () => ReactNode> = {
       <p className="relative font-mono text-sm text-muted-foreground">
         DotPattern — pure CSS radial mask
       </p>
+    </div>
+  ),
+  "stats-section": () => <StatsSection />,
+  "testimonials-section": () => <TestimonialsSection />,
+  "faq-section": () => <FaqSection />,
+  "cta-section": () => <CtaSection />,
+  "contact-section": () => <ContactSection />,
+  "site-footer": () => (
+    <div className="py-12">
+      <SiteFooter />
+    </div>
+  ),
+  "area-chart-card": () => (
+    <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+      <AreaChartCard />
+    </div>
+  ),
+  "data-table": () => (
+    <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+      <DataTable data={defaultMembers} columns={defaultMemberColumns} />
+    </div>
+  ),
+  "dashboard-shell": () => (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <DashboardShell>
+        <div className="space-y-6">
+          <KpiCards />
+          <AreaChartCard />
+          <DataTable data={defaultMembers} columns={defaultMemberColumns} />
+        </div>
+      </DashboardShell>
     </div>
   ),
 }

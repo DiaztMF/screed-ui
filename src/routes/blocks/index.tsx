@@ -23,6 +23,15 @@ const PREVIEWABLE = new Set([
   "pricing-grid",
   "auth-card",
   "dot-pattern",
+  "stats-section",
+  "testimonials-section",
+  "faq-section",
+  "cta-section",
+  "contact-section",
+  "site-footer",
+  "dashboard-shell",
+  "area-chart-card",
+  "data-table",
 ])
 
 export const Route = createFileRoute("/blocks/")({

@@ -18,11 +18,13 @@
     "@radix-ui/react-slot": "^1.2.4",
     "@tanstack/react-router": "^1.172.1",
     "@tanstack/react-start": "^1.170.3",
+    "@tanstack/react-table": "^8.21.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.562.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
+    "recharts": "^3.11.0",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
