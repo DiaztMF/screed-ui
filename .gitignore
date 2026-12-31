@@ -1,0 +1,14 @@
+node_modules
+dist
+.output
+.tanstack
+.nitro
+.vercel
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+public/r
+src/routeTree.gen.ts

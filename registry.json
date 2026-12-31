@@ -1,0 +1,144 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "screed-ui",
+  "homepage": "https://github.com/DiaztMF/screed-ui",
+  "items": [
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "Classname Helper",
+      "description": "Tailwind classname merge utility (clsx + tailwind-merge).",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        { "path": "src/registry/lib/utils.ts", "type": "registry:lib", "target": "lib/utils.ts" }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Accessible button primitive with CVA variants and asChild support.",
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/button.tsx", "type": "registry:ui", "target": "components/ui/button.tsx" }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Compact status or metadata badge.",
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/badge.tsx", "type": "registry:ui", "target": "components/ui/badge.tsx" }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Structured card container with header, action, content, and footer slots.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/card.tsx", "type": "registry:ui", "target": "components/ui/card.tsx" }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Single-line text input primitive.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/input.tsx", "type": "registry:ui", "target": "components/ui/input.tsx" }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Horizontal or vertical Radix separator line.",
+      "dependencies": ["@radix-ui/react-separator"],
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/separator.tsx", "type": "registry:ui", "target": "components/ui/separator.tsx" }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Minimal loading placeholder block.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/ui/skeleton.tsx", "type": "registry:ui", "target": "components/ui/skeleton.tsx" }
+      ]
+    },
+    {
+      "name": "dot-pattern",
+      "type": "registry:block",
+      "title": "Dot Pattern",
+      "description": "Pure CSS radial dot background with configurable fade mask.",
+      "registryDependencies": ["utils"],
+      "files": [
+        { "path": "src/registry/blocks/dot-pattern.tsx", "type": "registry:component", "target": "components/blocks/dot-pattern.tsx" }
+      ]
+    },
+    {
+      "name": "kpi-cards",
+      "type": "registry:block",
+      "title": "KPI Cards",
+      "description": "Responsive 4-column metric cards grid with monospace tabular numbers and trend badges.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "badge", "card"],
+      "files": [
+        { "path": "src/registry/blocks/kpi-cards.tsx", "type": "registry:component", "target": "components/blocks/kpi-cards.tsx" }
+      ]
+    },
+    {
+      "name": "hero-section",
+      "type": "registry:block",
+      "title": "Hero Section",
+      "description": "Framework-agnostic hero block with optional renderLink slot and CLI install snippet.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "badge", "button", "dot-pattern"],
+      "files": [
+        { "path": "src/registry/blocks/hero-section.tsx", "type": "registry:component", "target": "components/blocks/hero-section.tsx" }
+      ]
+    },
+    {
+      "name": "feature-grid",
+      "type": "registry:block",
+      "title": "Feature Grid",
+      "description": "3-column architectural feature grid with icon headers.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "card"],
+      "files": [
+        { "path": "src/registry/blocks/feature-grid.tsx", "type": "registry:component", "target": "components/blocks/feature-grid.tsx" }
+      ]
+    },
+    {
+      "name": "pricing-grid",
+      "type": "registry:block",
+      "title": "Pricing Grid",
+      "description": "Interactive pricing comparison section with monthly/annual billing toggle.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["utils", "badge", "button", "card"],
+      "files": [
+        { "path": "src/registry/blocks/pricing-grid.tsx", "type": "registry:component", "target": "components/blocks/pricing-grid.tsx" }
+      ]
+    },
+    {
+      "name": "auth-card",
+      "type": "registry:block",
+      "title": "Auth Card",
+      "description": "Framework-agnostic sign-in card wired via onSubmitValues for TanStack, Inertia, or Next.js.",
+      "registryDependencies": ["utils", "button", "card", "input", "separator"],
+      "files": [
+        { "path": "src/registry/blocks/auth-card.tsx", "type": "registry:component", "target": "components/blocks/auth-card.tsx" }
+      ]
+    }
+  ]
+}
