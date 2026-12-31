@@ -153,7 +153,7 @@ export function FeaturesSection() {
 
             <div className="flex flex-col sm:flex-row gap-4 pe-4 pt-2">
               <Button size="lg" className="cursor-pointer">
-                <a href="#" className='flex items-center'>
+                <a href="/starters" className='flex items-center'>
                   View Documentation
                   <ArrowRight className="ms-2 size-4" aria-hidden="true" />
                 </a>

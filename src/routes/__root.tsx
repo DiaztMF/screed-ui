@@ -7,9 +7,10 @@ import {
   createRootRoute,
   useRouterState,
 } from "@tanstack/react-router"
-import { Moon, Sun } from "lucide-react"
 
 import appCss from "@/styles/app.css?url"
+import { SiteFooter } from "@/components/site/site-footer"
+import { SiteHeader } from "@/components/site/site-header"
 import { Button } from "@/registry/ui/button"
 
 export const Route = createRootRoute({
@@ -17,11 +18,11 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Screed-UI — Multi-Target React & shadcn Registry" },
+      { title: "Screed-UI — 1-Page Templates, Blocks & Design System" },
       {
         name: "description",
         content:
-          "Lightweight, hardware-friendly UI library and shadcn registry targeting TanStack Start, Laravel Inertia, and Next.js.",
+          "Lightweight, hardware-friendly UI catalog and shadcn registry targeting TanStack Start, Laravel Inertia, and Next.js.",
       },
     ],
     links: [
@@ -32,30 +33,6 @@ export const Route = createRootRoute({
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
 })
-
-function ThemeToggle() {
-  const toggle = () => {
-    const next = !document.documentElement.classList.contains("dark")
-    document.documentElement.classList.toggle("dark", next)
-    try {
-      window.localStorage.setItem("screed-theme", next ? "dark" : "light")
-    } catch {
-      // ignore storage errors
-    }
-  }
-
-  return (
-    <Button
-      variant="ghost"
-      size="icon"
-      onClick={toggle}
-      aria-label="Toggle color theme"
-    >
-      <Sun className="hidden size-4 dark:block" />
-      <Moon className="block size-4 dark:hidden" />
-    </Button>
-  )
-}
 
 function RootDocument({ children }: { children: ReactNode }) {
   return (
@@ -78,9 +55,9 @@ function RootDocument({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const pathname = useRouterState({ select: (s) => s.location.pathname })
-  const isLanding = pathname === "/"
+  const isFullscreenTemplate = pathname === "/preview/saas-landing"
 
-  if (isLanding) {
+  if (isFullscreenTemplate) {
     return (
       <RootDocument>
         <Outlet />
@@ -91,51 +68,11 @@ function RootComponent() {
   return (
     <RootDocument>
       <div className="flex min-h-screen flex-col">
-        <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur">
-          <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
-            <Link
-              to="/"
-              className="flex items-center gap-2 font-semibold tracking-tight"
-            >
-              <span className="flex size-6 items-center justify-center rounded-sm bg-primary font-mono text-xs text-primary-foreground">
-                S
-              </span>
-              <span>Screed-UI</span>
-            </Link>
-
-            <nav
-              aria-label="Primary navigation"
-              className="flex items-center gap-1 sm:gap-2"
-            >
-              <Link
-                to="/blocks"
-                className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-                activeProps={{ className: "bg-accent text-foreground font-medium" }}
-              >
-                Blocks
-              </Link>
-              <Link
-                to="/starters"
-                className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-                activeProps={{ className: "bg-accent text-foreground font-medium" }}
-              >
-                Starters
-              </Link>
-              <ThemeToggle />
-            </nav>
-          </div>
-        </header>
-
+        <SiteHeader />
         <main className="flex-1">
           <Outlet />
         </main>
-
-        <footer className="border-t py-6 text-xs text-muted-foreground">
-          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 sm:flex-row sm:px-6 lg:px-8">
-            <p>Screed-UI — Built by Diazt Muhammad Firmansyah (MIT)</p>
-            <p className="font-mono">1 source → @screed &amp; @screed-next</p>
-          </div>
-        </footer>
+        <SiteFooter />
       </div>
     </RootDocument>
   )

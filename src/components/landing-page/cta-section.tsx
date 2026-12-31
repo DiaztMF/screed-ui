@@ -31,8 +31,8 @@ export function CTASection() {
 
               {/* Main Content */}
               <div className='space-y-6'>
-                <h1 className='text-4xl font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl'>
-                  Supercharge your team's
+                <h2 className='text-4xl font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl'>
+                  Supercharge your team&apos;s
                   <span className='flex sm:inline-flex justify-center'>
                     <span className='relative mx-2'>
                       <span className='bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent'>
@@ -42,7 +42,7 @@ export function CTASection() {
                     </span>
                     today
                   </span>
-                </h1>
+                </h2>
 
                 <p className='text-muted-foreground mx-auto max-w-2xl text-balance lg:text-xl'>
                   Stop building from scratch. Get production-ready components, templates and dashboards

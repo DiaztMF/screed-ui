@@ -119,7 +119,7 @@ export function ContactSection() {
                   Browse our comprehensive guides, tutorials, and component documentation.
                 </p>
                 <Button variant="outline" size="sm" className="cursor-pointer" asChild>
-                  <a href="#">
+                  <a href="/starters">
                     View Docs
                   </a>
                 </Button>
